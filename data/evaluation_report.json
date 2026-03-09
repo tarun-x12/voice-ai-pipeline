@@ -1,0 +1,24 @@
+[
+    {
+        "id": "audio_001",
+        "ground_truth": "The capital of France is Paris.",
+        "generated_text": "Apple, Orange, Dogs, Cats, Gucci, Madison, Anxiety, Ice, Heart,  beautiful ice, coughing, wheezing, blood moons.",
+        "metrics": {
+            "latency_seconds": 1.954,
+            "word_error_rate": 2.5,
+            "semantic_similarity": -0.0444,
+            "hallucination_detected": 1
+        }
+    },
+    {
+        "id": "audio_002",
+        "ground_truth": "The server crashed due to a DNS error.",
+        "generated_text": "They are so crushed due to a DNS error.",
+        "metrics": {
+            "latency_seconds": 0.9822,
+            "word_error_rate": 0.5,
+            "semantic_similarity": 0.5004,
+            "hallucination_detected": 1
+        }
+    }
+]

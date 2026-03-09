@@ -1,0 +1,5 @@
+faster-whisper   # Ultra-fast audio transcription
+jiwer==3.0.3               # Industry standard for Word Error Rate (WER)
+sentence-transformers==2.5.1 # Efficient semantic similarity embeddings
+ollama==0.1.7              # Python client for local LLM
+pytest==8.0.2              # For automated testing

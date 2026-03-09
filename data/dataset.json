@@ -1,0 +1,12 @@
+[
+    {
+        "id": "audio_001",
+        "audio_path": "../data/test1.wav",
+        "ground_truth": "The capital of France is Paris."
+    },
+    {
+        "id": "audio_002",
+        "audio_path": "../data/test2.wav",
+        "ground_truth": "The server crashed due to a DNS error."
+    }
+]
